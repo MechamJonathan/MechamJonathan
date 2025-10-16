@@ -1,7 +1,7 @@
 ### Hi I'm Jonathan
-- Favorite Languages: Python, C#, Go, Java
+- Favorite Languages: C#, Python, Go, Java
 - Familiar Tools: Git, CI/CD, PostgreSQL, SQLite, Docker, AWS, GCS, Jira
-- Currently learning Typescript and enjoying it
+- Currently learning Javascript/Typescript and enjoying it
 
 
 
