@@ -2,7 +2,7 @@
  
 I'm a Software Test Engineer in Salt Lake City, UT. I build test automation and CI infrastructure for medical diagnostics software at bioMérieux.
  
-Most of my work sits between testing and engineering: I design test frameworks, set up the pipelines that run them, build internal tools that show teams how their software is doing, and fix defects directly in production code.
+Most of my work sits between testing and engineering: I design test frameworks, set up the pipelines that run them, build internal tools, and fix defects directly in production code.
  
 ## What I do
  
