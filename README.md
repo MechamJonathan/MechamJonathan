@@ -6,7 +6,7 @@ Most of my work sits between testing and engineering: I design test frameworks, 
  
 ## What I do
  
-- **Test automation:** Playwright/TypeScript frameworks built from scratch (fixtures, page objects, config), plus C#/NUnit end-to-end suites
+- **Test automation:** Build Playwright/TypeScript frameworks (fixtures, page objects, config), plus C#/NUnit end-to-end suites
 - **CI/CD:** nightly and per-PR pipelines in Bitbucket Pipelines and GitHub Actions
 - **Regulated QA:** V&V under FDA design controls, with every test traced back to a requirement
 - **Interface testing:** HL7 over MLLP, HTTP/REST, WebSockets, FTP and SFTP
@@ -15,7 +15,7 @@ Most of my work sits between testing and engineering: I design test frameworks, 
 ## Featured projects
  
 ### [Device Simulator API](https://github.com/MechamJonathan/Device-Simulator-API)
-I wanted a project that looked like my real work, so I built an ASP.NET Core API that fakes three lab analyzers streaming readings over SignalR. You can make the devices misbehave on purpose: drop the connection, add latency or send broken payloads. The Playwright suite has one test per requirement and runs in GitHub Actions on every push.
+I wanted a project that looked like my real work, so I built an ASP.NET Core API that fakes three lab analyzers streaming readings over SignalR. The devices can misbehave on purpose: drop the connection, add latency or send broken payloads. The Playwright suite has one test per requirement and runs in GitHub Actions on every push.
  
 `C#` `ASP.NET Core` `SignalR` `TypeScript` `Playwright` `GitHub Actions`
  
